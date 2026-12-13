@@ -16,6 +16,7 @@ App for Streaming Movies and TV shows on iOS and tvOS
   - [Install via AltStore](https://spx.vercel.app/1/altstore%3A%2F%2Finstall%3Furl%3Dhttps%3A%2F%2Fgithub.com%2FStreamerApp%2FStreamer%2Freleases%2Flatest%2Fdownload%2FStreamer-iOS.ipa) 
   - [AltStore Source](https://raw.githubusercontent.com/StreamerApp/Streamer/main/altstore.json) | [View Online](https://therealfoxster.github.io/altsource-viewer/app.html?source=https://raw.githubusercontent.com/StreamerApp/Streamer/main/altstore.json&id=com.streamer.ios)
   - [Install via Sideloady](https://spx.vercel.app/1/sideloadly%3Ahttps%3A%2F%2Fgithub.com%2FStreamerApp%2FStreamer%2Freleases%2Flatest%2Fdownload%2FStreamer-iOS.ipa)
+  - [Install via BeamIPA (macOS & Windows)](https://beamipa.app/install?repo=StreamerApp/Streamer)
 
 
 [![altstore](https://user-images.githubusercontent.com/96978272/174394045-5abfb308-aaf5-46b5-8458-aff91b958a63.png)](https://spx.vercel.app/1/altstore%3A%2F%2Finstall%3Furl%3Dhttps%3A%2F%2Fgithub.com%2FStreamerApp%2FStreamer%2Freleases%2Flatest%2Fdownload%2FStreamer-iOS.ipa)
@@ -29,6 +30,7 @@ App for Streaming Movies and TV shows on iOS and tvOS
   - [Download iPA](https://github.com/StreamerApp/Streamer/releases/latest/download/Streamer-tvOS.ipa)
   - Use [iOS App signer](https://www.iosappsigner.com/)
   - [Install via Sideloady](https://spx.vercel.app/1/sideloadly%3Ahttps%3A%2F%2Fgithub.com%2FStreamerApp%2FStreamer%2Freleases%2Flatest%2Fdownload%2FStreamer-tvOS.ipa)
+  - [Install via BeamIPA (macOS & Windows, wireless Apple TV)](https://beamipa.app/install?repo=StreamerApp/Streamer)
 
 
 
